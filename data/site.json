@@ -3,7 +3,11 @@
   "contact_email": "esmr.20@outlook.com",
   "store_url": "https://esmr.gumroad.com",
   "social": [
+    {"name": "YouTube", "url": "https://www.youtube.com/@E-THINKCR"},
+    {"name": "Facebook", "url": "https://www.facebook.com/61596249650317"},
     {"name": "Instagram", "url": "https://www.instagram.com/ethinkcr/"},
+    {"name": "TikTok", "url": "https://www.tiktok.com/@ethinkcr1"},
+    {"name": "Pinterest", "url": "https://www.pinterest.com/esmr200208/"},
     {"name": "Blog", "url": "https://ethinkcr.blogspot.com/"},
     {"name": "Gumroad", "url": "https://esmr.gumroad.com"}
   ]

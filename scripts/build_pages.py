@@ -48,6 +48,7 @@ T = {
         "main_nav": "Menú principal",
         "footer_nav": "Enlaces legales",
         "logo_alt": "Logo de E-Thinkcr for Kids",
+        "social_label": "Redes sociales de E-THINKCR",
     },
     "en": {
         "skip": "Skip to content",
@@ -68,6 +69,7 @@ T = {
         "main_nav": "Main menu",
         "footer_nav": "Legal links",
         "logo_alt": "E-Thinkcr for Kids logo",
+        "social_label": "E-THINKCR social media",
     },
 }
 
@@ -144,6 +146,9 @@ def layout(lang: str, key: str, title: str, description: str, main: str, robots:
         <p>{t["copyright"]}</p>
         <p>{t["secure"]}</p>
       </div>
+      <ul class="footer-links footer-social" aria-label="{t["social_label"]}">
+        {"".join(f"<li>{ext(x['url'], x['name'])}</li>" for x in CFG["social"])}
+      </ul>
       <nav aria-label="{t["footer_nav"]}">
         <ul class="footer-links">
           <li><a href="{url(lang, "privacidad")}">{t["privacy"]}</a></li>

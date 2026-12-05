@@ -391,3 +391,11 @@ def test_urls_have_no_html_extension(pages, parsed):
             if l.get("rel") in ("canonical", "alternate"):
                 assert not l["href"].endswith(".html"), (p, l["href"])
     assert ".html<" not in (SITE / "sitemap.xml").read_text(encoding="utf-8")
+
+
+def test_social_links_on_every_page(pages, parsed):
+    """Las redes de E-THINKCR aparecen en el pie de todas las páginas."""
+    for p in pages:
+        hrefs = [h for h, _ in parsed(p).links]
+        for s in SITE_CFG["social"]:
+            assert s["url"] in hrefs, (p, s["name"])
