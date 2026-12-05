@@ -1,0 +1,10 @@
+{
+  "base_url": "https://ethinkcr.pages.dev",
+  "contact_email": "esmr.20@outlook.com",
+  "store_url": "https://esmr.gumroad.com",
+  "social": [
+    {"name": "Instagram", "url": "https://www.instagram.com/ethinkcr/"},
+    {"name": "Blog", "url": "https://ethinkcr.blogspot.com/"},
+    {"name": "Gumroad", "url": "https://esmr.gumroad.com"}
+  ]
+}

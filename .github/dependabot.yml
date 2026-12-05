@@ -1,0 +1,7 @@
+# El sitio no usa paquetes en tiempo de ejecución; esto vigila las acciones de GitHub si se agregan.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
