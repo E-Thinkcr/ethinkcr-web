@@ -127,7 +127,8 @@ ES_ROUTES = ["index.html", "kids/index.html", "viajes/index.html", "nosotros/ind
 PRODUCTS = json.loads((DATA / "products.json").read_text(encoding="utf-8"))
 SITE_CFG = json.loads((DATA / "site.json").read_text(encoding="utf-8"))
 STORE_PREFIX = "https://esmr.gumroad.com/l/"
-FORBIDDEN = [r"\b26 cuentos\b", r"\b26 stories\b", r"\bMEP\b", r"\bComit[ée]\b",
+# "26 cuentos" estaba prohibido mientras Gumroad tenía 21; desde el 2026-12-11 la Biblioteca tiene 26.
+FORBIDDEN = [r"\bMEP\b", r"\bComit[ée]\b",
              r"\bAirbnb\b", r"\btours?\b", r"\d+\s?%"]
 
 

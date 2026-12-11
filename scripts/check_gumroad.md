@@ -16,3 +16,11 @@ y después `python3 -m pytest -q`.
 | 2026-12-05 | La Fortuna · guía | sí | — | — | $9 | OK |
 
 **Importante:** cuando se suban a Gumroad los paquetes nuevos (26 cuentos), hay que actualizar los números aquí y en `data/products.json` **el mismo día**.
+
+| Fecha | Producto | URL responde | Cuentos en Gumroad | Cuentos en el sitio | Precio | Resultado |
+|---|---|---|---|---|---|---|
+| 2026-12-11 | Pack Aventuras Ticas | sí | 6 | 6 | $5 | Corregido (antes 5) |
+| 2026-12-11 | Pack Animales de Costa Rica | sí | 7 | 7 | $5 | Corregido (antes 5) |
+| 2026-12-11 | Pack Tradiciones Ticas | sí | 6 | 6 | $5 | Corregido (antes 5) |
+| 2026-12-11 | Pack Cuentos y Leyendas | sí | 7 | 7 | $5 | Corregido (antes 6) |
+| 2026-12-11 | Biblioteca Completa | sí | 26 | 26 | $10 | Corregido (antes 21) |

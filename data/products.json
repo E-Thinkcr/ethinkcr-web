@@ -18,7 +18,7 @@
     "name_en": "Tico Adventures Pack",
     "desc_es": "Aventuras por Costa Rica con animales y personajes ticos.",
     "desc_en": "Adventures across Costa Rica with animals and Tico characters.",
-    "stories": 5,
+    "stories": 6,
     "price": "$5",
     "url": "https://esmr.gumroad.com/l/kids-aventuras",
     "img": "pack-aventuras"
@@ -30,7 +30,7 @@
     "name_en": "Animals of Costa Rica Pack",
     "desc_es": "La perezosa, el tucán, la ranita roja y más animales de Costa Rica.",
     "desc_en": "The sloth, the toucan, the red frog and more Costa Rican animals.",
-    "stories": 5,
+    "stories": 7,
     "price": "$5",
     "url": "https://esmr.gumroad.com/l/kids-animales",
     "img": "pack-animales"
@@ -42,7 +42,7 @@
     "name_en": "Tico Traditions Pack",
     "desc_es": "Mascaradas, carretas de colores, faroles y la Navidad tica.",
     "desc_en": "Masquerades, colorful oxcarts, lanterns and a Tico Christmas.",
-    "stories": 5,
+    "stories": 6,
     "price": "$5",
     "url": "https://esmr.gumroad.com/l/kids-tradiciones",
     "img": "pack-tradiciones"
@@ -54,7 +54,7 @@
     "name_en": "Tales and Legends of Costa Rica Pack",
     "desc_es": "Leyendas tradicionales de Costa Rica contadas para niños.",
     "desc_en": "Traditional legends retold for children, with no scares.",
-    "stories": 6,
+    "stories": 7,
     "price": "$5",
     "url": "https://esmr.gumroad.com/l/kids-leyendas",
     "img": "pack-leyendas"
@@ -66,7 +66,7 @@
     "name_en": "E-Thinkcr for Kids Complete Library",
     "desc_es": "Todos nuestros cuentos en una sola descarga. La mejor opción para la familia.",
     "desc_en": "All our stories in a single download. The best value for families.",
-    "stories": 21,
+    "stories": 26,
     "price": "$10",
     "url": "https://esmr.gumroad.com/l/kids-biblioteca",
     "img": "biblioteca"
