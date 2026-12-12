@@ -102,5 +102,31 @@
     "price": "$9",
     "url": "https://esmr.gumroad.com/l/zfnylm",
     "img": "fortuna"
+  },
+  {
+    "id": "mexico-tlacuache",
+    "section": "kids",
+    "country": "mx",
+    "name_es": "El tlacuache que trajo el fuego",
+    "name_en": "The Opossum Who Brought Fire",
+    "desc_es": "Una leyenda mazateca de México para colorear en español e inglés, para niños de 3 a 9 años.",
+    "desc_en": "A Mazatec legend from Mexico to color in Spanish and English, for kids ages 3 to 9.",
+    "stories": 1,
+    "price": "free",
+    "url": "https://esmr.gumroad.com/l/sxtaem",
+    "img": "mexico-tlacuache"
+  },
+  {
+    "id": "usa-johnny-appleseed",
+    "section": "kids",
+    "country": "us",
+    "name_es": "Johnny Appleseed, el hombre que sembraba manzanas",
+    "name_en": "Johnny Appleseed, the man who planted apples",
+    "desc_es": "La historia del hombre que sembraba manzanas, para colorear en español e inglés, de 3 a 9 años.",
+    "desc_en": "The story of the man who planted apples, to color in Spanish and English, ages 3 to 9.",
+    "stories": 1,
+    "price": "free",
+    "url": "https://esmr.gumroad.com/l/oregu",
+    "img": "usa-johnny-appleseed"
   }
 ]
