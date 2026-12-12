@@ -238,3 +238,9 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Secciones por país */
+.country-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.5rem 0 0; }
+.country { margin-top: 2.5rem; scroll-margin-top: 1rem; }
+.country h2 { font-size: clamp(1.3rem, 3vw, 1.75rem); }
+.country .cards { margin-top: 1rem; }

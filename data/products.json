@@ -2,6 +2,7 @@
   {
     "id": "tio-conejo",
     "section": "kids",
+    "country": "cr",
     "name_es": "Tío Conejo y el queso de la luna",
     "name_en": "Uncle Rabbit and the Moon Cheese",
     "desc_es": "Un cuento completo para pintar en pantalla o imprimir. Ideal para conocer cómo funcionan nuestros libros.",
@@ -14,6 +15,7 @@
   {
     "id": "pack-aventuras",
     "section": "kids",
+    "country": "cr",
     "name_es": "Pack Aventuras Ticas",
     "name_en": "Tico Adventures Pack",
     "desc_es": "Aventuras por Costa Rica con animales y personajes ticos.",
@@ -26,6 +28,7 @@
   {
     "id": "pack-animales",
     "section": "kids",
+    "country": "cr",
     "name_es": "Pack Animales de Costa Rica",
     "name_en": "Animals of Costa Rica Pack",
     "desc_es": "La perezosa, el tucán, la ranita roja y más animales de Costa Rica.",
@@ -38,6 +41,7 @@
   {
     "id": "pack-tradiciones",
     "section": "kids",
+    "country": "cr",
     "name_es": "Pack Tradiciones Ticas",
     "name_en": "Tico Traditions Pack",
     "desc_es": "Mascaradas, carretas de colores, faroles y la Navidad tica.",
@@ -50,6 +54,7 @@
   {
     "id": "pack-leyendas",
     "section": "kids",
+    "country": "cr",
     "name_es": "Pack Cuentos y Leyendas de Costa Rica",
     "name_en": "Tales and Legends of Costa Rica Pack",
     "desc_es": "Leyendas tradicionales de Costa Rica contadas para niños.",
@@ -62,6 +67,7 @@
   {
     "id": "biblioteca",
     "section": "kids",
+    "country": "cr",
     "name_es": "Biblioteca Completa E-Thinkcr for Kids",
     "name_en": "E-Thinkcr for Kids Complete Library",
     "desc_es": "Todos nuestros cuentos en una sola descarga. La mejor opción para la familia.",
@@ -74,6 +80,7 @@
   {
     "id": "fortuna-demo",
     "section": "travels",
+    "country": "cr",
     "name_es": "La Fortuna y el Volcán Arenal · Demo gratis",
     "name_en": "La Fortuna and Arenal Volcano · Free demo",
     "desc_es": "Una muestra de la guía: historias del lugar y vocabulario en dos idiomas.",
@@ -86,6 +93,7 @@
   {
     "id": "fortuna-guia",
     "section": "travels",
+    "country": "cr",
     "name_es": "La Fortuna y el Volcán Arenal · Guía interactiva bilingüe",
     "name_en": "La Fortuna and Arenal Volcano · Bilingual interactive guide",
     "desc_es": "La guía completa para planear tu visita, con historias y enlaces útiles para viajeros.",

@@ -184,8 +184,44 @@ def card(lang: str, p: dict) -> str:
         </article>"""
 
 
-def cards(lang: str, section: str) -> str:
-    return "\n".join(card(lang, p) for p in PRODUCTS if p["section"] == section)
+def cards(lang: str, section: str, country: str | None = None) -> str:
+    return "\n".join(card(lang, p) for p in PRODUCTS
+                     if p["section"] == section and (country is None or p["country"] == country))
+
+
+# Países de cada sección, en el orden en que se muestran. Para abrir un país nuevo:
+# agregarlo aquí y poner "country" en sus productos de data/products.json.
+COUNTRIES = {
+    "cr": {"id": "costa-rica", "es": "Costa Rica", "en": "Costa Rica"},
+    "mx": {"id": "mexico", "es": "México", "en": "Mexico"},
+    "us": {"id": "usa", "es": "Estados Unidos (USA)", "en": "United States (USA)"},
+}
+SECTION_COUNTRIES = {"kids": ["cr", "mx", "us"], "travels": ["cr"]}
+SOON = {
+    "es": "Próximamente: estamos preparando los primeros cuentos de {name}.",
+    "en": "Coming soon: we are preparing the first stories from {name}.",
+}
+COUNTRY_NAV = {"es": "Elegir país", "en": "Choose a country"}
+
+
+def country_sections(lang: str, section: str) -> str:
+    """Una sección por país (con su título y ancla) y un menú para saltar entre ellas."""
+    codes = SECTION_COUNTRIES[section]
+    parts = []
+    if len(codes) > 1:
+        links = "".join(f'<li><a class="btn btn--ghost" href="#{COUNTRIES[c]["id"]}">{COUNTRIES[c][lang]}</a></li>'
+                        for c in codes)
+        parts.append(f'        <nav class="country-nav" aria-label="{COUNTRY_NAV[lang]}"><ul>{links}</ul></nav>')
+    for c in codes:
+        info = COUNTRIES[c]
+        body = cards(lang, section, c)
+        if body:
+            inner = f'          <div class="cards">\n{body}\n          </div>'
+        else:
+            inner = f'          <p class="section__intro country__soon">{SOON[lang].format(name=info[lang])}</p>'
+        parts.append(f'        <section class="country" id="{info["id"]}" aria-labelledby="{info["id"]}-t">\n'
+                     f'          <h2 id="{info["id"]}-t">{info[lang]}</h2>\n{inner}\n        </section>')
+    return "\n".join(parts)
 
 
 # ---------------- Contenido en español ----------------
@@ -248,7 +284,7 @@ def es_pages() -> dict:
       <div class="container">
         <span class="audience-note">Para familias con niños de 3 a 9 años</span>
         <h1>E-Thinkcr for Kids</h1>
-        <p class="section__intro">Cuentos de Costa Rica para pintar con el dedo en la pantalla o imprimir y colorear a mano. Cada cuento trae voz en español y en inglés, para que los niños aprendan los dos idiomas mientras juegan.</p>
+        <p class="section__intro">Cuentos de Costa Rica, y pronto de México y Estados Unidos, para pintar con el dedo en la pantalla o imprimir y colorear a mano. Cada cuento trae voz en español y en inglés, para que los niños aprendan los dos idiomas mientras juegan.</p>
         <ul class="features">
           <li><strong>Dos versiones</strong>Pequeños (3 a 5 años): no necesitan leer, una voz narra cada página. Lectores (6 a 9 años): cuento más largo con misiones de colores.</li>
           <li><strong>Voz ES + EN</strong>Un botón cambia el texto y la voz entre español e inglés.</li>
@@ -256,9 +292,7 @@ def es_pages() -> dict:
           <li><strong>Para imprimir</strong>Cada página se puede imprimir en blanco o como quedó pintada.</li>
         </ul>
         <p class="section__intro">Funciona en computadora, tablet o celular, sin instalar nada y sin internet. Empiece por el cuento gratis.</p>
-        <div class="cards">
-{cards(lang, "kids")}
-        </div>
+{country_sections(lang, "kids")}
       </div>
     </section>""")
 
@@ -270,9 +304,7 @@ def es_pages() -> dict:
         <h1>E-Think Travels · Sección Adultos</h1>
         <p class="section__intro">Guías interactivas para planear su viaje por Costa Rica. Cada guía combina historias del lugar, datos prácticos y vocabulario en español e inglés, para que disfrute el destino y aprenda el idioma al mismo tiempo.</p>
         <p class="section__intro">Primer destino: La Fortuna y el Volcán Arenal. Pruebe la demo gratis antes de comprar.</p>
-        <div class="cards">
-{cards(lang, "travels")}
-        </div>
+{country_sections(lang, "travels")}
       </div>
     </section>""")
 
@@ -444,7 +476,7 @@ def en_pages() -> dict:
       <div class="container">
         <span class="audience-note">For families with children ages 3 to 9</span>
         <h1>E-Thinkcr for Kids</h1>
-        <p class="section__intro">Costa Rican stories to color with a finger on screen, or print and color by hand. Every story is narrated in English and Spanish, so children learn both languages while they play.</p>
+        <p class="section__intro">Stories from Costa Rica, and soon from Mexico and the United States, to color with a finger on screen, or print and color by hand. Every story is narrated in English and Spanish, so children learn both languages while they play.</p>
         <ul class="features">
           <li><strong>Two versions</strong>Little ones (ages 3–5): no reading needed, a voice reads every page. Readers (ages 6–9): a longer story with color missions.</li>
           <li><strong>EN + ES voice</strong>One button switches the text and narration between English and Spanish.</li>
@@ -452,9 +484,7 @@ def en_pages() -> dict:
           <li><strong>Printable</strong>Print any page blank or as it was colored.</li>
         </ul>
         <p class="section__intro">Works on a computer, tablet or phone. Nothing to install and no internet needed. Start with the free story.</p>
-        <div class="cards">
-{cards(lang, "kids")}
-        </div>
+{country_sections(lang, "kids")}
       </div>
     </section>""")
 
@@ -466,9 +496,7 @@ def en_pages() -> dict:
         <h1>E-Think Travels · Adult Section</h1>
         <p class="section__intro">Interactive guides to plan your trip around Costa Rica. Each guide combines local stories, practical tips and vocabulary in English and Spanish, so you can enjoy the destination and learn the language at the same time.</p>
         <p class="section__intro">First destination: La Fortuna and Arenal Volcano. Try the free demo before you buy.</p>
-        <div class="cards">
-{cards(lang, "travels")}
-        </div>
+{country_sections(lang, "travels")}
       </div>
     </section>""")
 

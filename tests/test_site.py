@@ -400,3 +400,31 @@ def test_social_links_on_every_page(pages, parsed):
         hrefs = [h for h, _ in parsed(p).links]
         for s in SITE_CFG["social"]:
             assert s["url"] in hrefs, (p, s["name"])
+
+
+# ---------- Secciones por país ----------
+
+COUNTRY_CODES = {"cr", "mx", "us"}
+
+
+def test_products_have_country():
+    for p in PRODUCTS:
+        assert p.get("country") in COUNTRY_CODES, p["id"]
+
+
+def test_kids_has_country_sections():
+    for rel in ("kids/index.html", "en/kids/index.html"):
+        html = (SITE / rel).read_text(encoding="utf-8")
+        for cid in ("costa-rica", "mexico", "usa"):
+            assert f'id="{cid}"' in html, (rel, cid)
+            assert f'href="#{cid}"' in html, (rel, cid)
+
+
+def test_cards_sit_in_their_country(pages):
+    by_id = {x["id"]: x for x in PRODUCTS}
+    ids = {"cr": "costa-rica", "mx": "mexico", "us": "usa"}
+    for p in pages:
+        html = p.read_text(encoding="utf-8")
+        for sec in re.finditer(r'<section class="country" id="([^"]+)"(.*?)</section>', html, re.S):
+            for pid in re.findall(r'data-product="([^"]+)"', sec.group(2)):
+                assert ids[by_id[pid]["country"]] == sec.group(1), (p, pid)

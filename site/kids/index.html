@@ -41,7 +41,7 @@
       <div class="container">
         <span class="audience-note">Para familias con niños de 3 a 9 años</span>
         <h1>E-Thinkcr for Kids</h1>
-        <p class="section__intro">Cuentos de Costa Rica para pintar con el dedo en la pantalla o imprimir y colorear a mano. Cada cuento trae voz en español y en inglés, para que los niños aprendan los dos idiomas mientras juegan.</p>
+        <p class="section__intro">Cuentos de Costa Rica, y pronto de México y Estados Unidos, para pintar con el dedo en la pantalla o imprimir y colorear a mano. Cada cuento trae voz en español y en inglés, para que los niños aprendan los dos idiomas mientras juegan.</p>
         <ul class="features">
           <li><strong>Dos versiones</strong>Pequeños (3 a 5 años): no necesitan leer, una voz narra cada página. Lectores (6 a 9 años): cuento más largo con misiones de colores.</li>
           <li><strong>Voz ES + EN</strong>Un botón cambia el texto y la voz entre español e inglés.</li>
@@ -49,7 +49,10 @@
           <li><strong>Para imprimir</strong>Cada página se puede imprimir en blanco o como quedó pintada.</li>
         </ul>
         <p class="section__intro">Funciona en computadora, tablet o celular, sin instalar nada y sin internet. Empiece por el cuento gratis.</p>
-        <div class="cards">
+        <nav class="country-nav" aria-label="Elegir país"><ul><li><a class="btn btn--ghost" href="#costa-rica">Costa Rica</a></li><li><a class="btn btn--ghost" href="#mexico">México</a></li><li><a class="btn btn--ghost" href="#usa">Estados Unidos (USA)</a></li></ul></nav>
+        <section class="country" id="costa-rica" aria-labelledby="costa-rica-t">
+          <h2 id="costa-rica-t">Costa Rica</h2>
+          <div class="cards">
         <article class="card" data-product="tio-conejo">
           <img class="card__img" src="/assets/img/tio-conejo.webp" alt="Tío Conejo y el queso de la luna" width="800" height="450" loading="lazy">
           <div class="card__body">
@@ -104,7 +107,16 @@
             <a class="btn btn--primary btn--buy" href="https://esmr.gumroad.com/l/kids-biblioteca" rel="noopener noreferrer">Ver en la tienda</a>
           </div>
         </article>
-        </div>
+          </div>
+        </section>
+        <section class="country" id="mexico" aria-labelledby="mexico-t">
+          <h2 id="mexico-t">México</h2>
+          <p class="section__intro country__soon">Próximamente: estamos preparando los primeros cuentos de México.</p>
+        </section>
+        <section class="country" id="usa" aria-labelledby="usa-t">
+          <h2 id="usa-t">Estados Unidos (USA)</h2>
+          <p class="section__intro country__soon">Próximamente: estamos preparando los primeros cuentos de Estados Unidos (USA).</p>
+        </section>
       </div>
     </section>
   </main>
